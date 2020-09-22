@@ -1,0 +1,1 @@
+The Java Swing GUI was developed using the Netbeans Matisse form builder.  There are *.form files in the source that can be read by the builder tool to ease maintenance.   However, since Netbeans was passed to the Apache Software Foundation years ago it appears the form builder has no longer been included.   In order to use it one would need to use Netbeans 8.2 with Java 8.
